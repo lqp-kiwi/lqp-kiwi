@@ -2,10 +2,10 @@
 I am a Ph.D. student in Data Science at Rowan University, working at the intersection of robotics, machine learning, and autonomous systems. My research and work focus on developing AI-driven methods for agricultural monitoring, soil regeneration metrics, and intelligent drone-based sensing systems.
 
 ## 🔭 Research interests
-- AI-Enabled Autonomous Systems & Drones
+- AI-Enabled Autonomous Drones
 - Robotics & Multi-Embodiment Systems
-- Precision Agriculture & Soil Regeneration
-- Data Science & Agricultural Data Analytics
+- Precision Mapping and Localization
+- Regenerative Agricultural Data Analytics
 
 ## Technical Skills 
 <p> 
