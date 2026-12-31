@@ -5,7 +5,6 @@ I am a Ph.D. student in Data Science at Rowan University, working at the interse
 - AI-Enabled Autonomous Drones
 - Robotics & Multi-Embodiment Systems
 - Precision Mapping and Localization
-- Regenerative Agricultural Data Analytics
 
 ## Technical Skills 
 <p> 
